@@ -1,6 +1,0 @@
-{
-  "name": "BlueRoof Supermarket",
-  "description": "BlueRoof Supermarket — We're Here To Feed The Nation. Shop fresh groceries, bulk pantry staples, beverages, and household essentials online with local delivery and WhatsApp ordering.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
